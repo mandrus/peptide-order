@@ -1,0 +1,2858 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peptide Bulk Order - November 2025</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #f5f5f5;
+            padding: 16px;
+            line-height: 1.5;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 24px 20px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 24px;
+            margin-bottom: 8px;
+        }
+
+        .header p {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        .order-form {
+            padding: 20px;
+        }
+
+        .name-input {
+            margin-bottom: 24px;
+        }
+
+        .name-input label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: #333;
+        }
+
+        .name-input input {
+            width: 100%;
+            padding: 12px;
+            font-size: 16px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            transition: border-color 0.3s;
+        }
+
+        .name-input input:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .product-category {
+            margin-bottom: 20px;
+        }
+
+        .category-header {
+            background: #f8f9fa;
+            padding: 12px 16px;
+            font-weight: 600;
+            color: #495057;
+            border-radius: 8px;
+            margin-bottom: 12px;
+            font-size: 16px;
+        }
+
+        .product-item {
+            display: flex;
+            align-items: center;
+            padding: 12px;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            margin-bottom: 8px;
+            background: white;
+        }
+
+        .product-info {
+            flex: 1;
+        }
+
+        .product-name {
+            font-weight: 600;
+            color: #333;
+            font-size: 15px;
+        }
+
+        .product-code {
+            color: #666;
+            font-size: 13px;
+        }
+
+        .product-price {
+            color: #667eea;
+            font-weight: 600;
+            margin-right: 12px;
+            font-size: 15px;
+        }
+
+        .quantity-input {
+            width: 60px;
+        }
+
+        .quantity-input input {
+            width: 100%;
+            padding: 8px;
+            text-align: center;
+            border: 2px solid #e0e0e0;
+            border-radius: 6px;
+            font-size: 16px;
+        }
+
+        .summary {
+            position: sticky;
+            bottom: 0;
+            background: white;
+            border-top: 2px solid #e0e0e0;
+            padding: 20px;
+            margin: -20px -20px 0 -20px;
+        }
+
+        .summary-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+            font-size: 15px;
+        }
+
+        .summary-row.total {
+            font-size: 20px;
+            font-weight: 700;
+            color: #667eea;
+            padding-top: 12px;
+            border-top: 2px solid #e0e0e0;
+            margin-top: 12px;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 16px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            margin-top: 16px;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+
+        .submit-btn:active {
+            transform: scale(0.98);
+        }
+
+        .instructions {
+            background: #fff3cd;
+            border: 1px solid #ffc107;
+            border-radius: 8px;
+            padding: 12px;
+            margin-bottom: 20px;
+            font-size: 14px;
+            color: #856404;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🧪 Peptide Bulk Order</h1>
+            <p>November 2025 - Group Purchase</p>
+        </div>
+
+        <div class="order-form">
+            <div class="instructions">
+                📋 Enter your name and select quantities for each peptide you'd like to order. Your total will calculate automatically.
+            </div>
+
+            <div class="name-input">
+                <label for="customerName">Your Name</label>
+                <input type="text" id="customerName" placeholder="Enter your name" required>
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">Samaglutide</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Samaglutide</div>
+                        <div class="product-code">SM5</div>
+                    </div>
+                    <div class="product-price">35$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="35" 
+                               data-code="SM5"
+                               data-name="Samaglutide"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Samaglutide</div>
+                        <div class="product-code">SM10</div>
+                    </div>
+                    <div class="product-price">45$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="45" 
+                               data-code="SM10"
+                               data-name="Samaglutide"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Samaglutide</div>
+                        <div class="product-code">SM15</div>
+                    </div>
+                    <div class="product-price">60$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="60" 
+                               data-code="SM15"
+                               data-name="Samaglutide"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Samaglutide</div>
+                        <div class="product-code">SM20</div>
+                    </div>
+                    <div class="product-price">70$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="70" 
+                               data-code="SM20"
+                               data-name="Samaglutide"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Samaglutide</div>
+                        <div class="product-code">SM30</div>
+                    </div>
+                    <div class="product-price">90$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="90" 
+                               data-code="SM30"
+                               data-name="Samaglutide"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">Tirzepatide</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Tirzepatide</div>
+                        <div class="product-code">TR5</div>
+                    </div>
+                    <div class="product-price">40$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="40" 
+                               data-code="TR5"
+                               data-name="Tirzepatide"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Tirzepatide</div>
+                        <div class="product-code">TR10</div>
+                    </div>
+                    <div class="product-price">50$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="50" 
+                               data-code="TR10"
+                               data-name="Tirzepatide"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Tirzepatide</div>
+                        <div class="product-code">TR15</div>
+                    </div>
+                    <div class="product-price">60$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="60" 
+                               data-code="TR15"
+                               data-name="Tirzepatide"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Tirzepatide</div>
+                        <div class="product-code">TR20</div>
+                    </div>
+                    <div class="product-price">70$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="70" 
+                               data-code="TR20"
+                               data-name="Tirzepatide"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Tirzepatide</div>
+                        <div class="product-code">TR30</div>
+                    </div>
+                    <div class="product-price">90$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="90" 
+                               data-code="TR30"
+                               data-name="Tirzepatide"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Tirzepatide</div>
+                        <div class="product-code">TR40</div>
+                    </div>
+                    <div class="product-price">115$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="115" 
+                               data-code="TR40"
+                               data-name="Tirzepatide"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Tirzepatide</div>
+                        <div class="product-code">TR50</div>
+                    </div>
+                    <div class="product-price">145$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="145" 
+                               data-code="TR50"
+                               data-name="Tirzepatide"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Tirzepatide</div>
+                        <div class="product-code">TR60</div>
+                    </div>
+                    <div class="product-price">170$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="170" 
+                               data-code="TR60"
+                               data-name="Tirzepatide"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Tirzepatide</div>
+                        <div class="product-code">TR100</div>
+                    </div>
+                    <div class="product-price">272$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="272" 
+                               data-code="TR100"
+                               data-name="Tirzepatide"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">Retatrutide</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Retatrutide</div>
+                        <div class="product-code">RT5</div>
+                    </div>
+                    <div class="product-price">55$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="55" 
+                               data-code="RT5"
+                               data-name="Retatrutide"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Retatrutide</div>
+                        <div class="product-code">RT10</div>
+                    </div>
+                    <div class="product-price">80$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="80" 
+                               data-code="RT10"
+                               data-name="Retatrutide"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Retatrutide</div>
+                        <div class="product-code">RT15</div>
+                    </div>
+                    <div class="product-price">100$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="100" 
+                               data-code="RT15"
+                               data-name="Retatrutide"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Retatrutide</div>
+                        <div class="product-code">RT20</div>
+                    </div>
+                    <div class="product-price">130$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="130" 
+                               data-code="RT20"
+                               data-name="Retatrutide"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Retatrutide</div>
+                        <div class="product-code">RT30</div>
+                    </div>
+                    <div class="product-price">160$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="160" 
+                               data-code="RT30"
+                               data-name="Retatrutide"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Retatrutide</div>
+                        <div class="product-code">RT40</div>
+                    </div>
+                    <div class="product-price">200$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="200" 
+                               data-code="RT40"
+                               data-name="Retatrutide"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Retatrutide</div>
+                        <div class="product-code">RT50</div>
+                    </div>
+                    <div class="product-price">245$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="245" 
+                               data-code="RT50"
+                               data-name="Retatrutide"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Retatrutide</div>
+                        <div class="product-code">RT60</div>
+                    </div>
+                    <div class="product-price">290$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="290" 
+                               data-code="RT60"
+                               data-name="Retatrutide"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">hgh</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">hgh</div>
+                        <div class="product-code">H10</div>
+                    </div>
+                    <div class="product-price">50$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="50" 
+                               data-code="H10"
+                               data-name="hgh"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">hgh</div>
+                        <div class="product-code">H15</div>
+                    </div>
+                    <div class="product-price">80$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="80" 
+                               data-code="H15"
+                               data-name="hgh"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">Melatonin</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Melatonin</div>
+                        <div class="product-code">MT10</div>
+                    </div>
+                    <div class="product-price">60$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="60" 
+                               data-code="MT10"
+                               data-name="Melatonin"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">MT-2 (Melanotan 2Acetate)</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">MT-2 (Melanotan 2Acetate)</div>
+                        <div class="product-code">ML10</div>
+                    </div>
+                    <div class="product-price">45$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="45" 
+                               data-code="ML10"
+                               data-name="MT-2 (Melanotan 2Acetate)"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">GHK-CU</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">GHK-CU</div>
+                        <div class="product-code">CU50</div>
+                    </div>
+                    <div class="product-price">30$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="30" 
+                               data-code="CU50"
+                               data-name="GHK-CU"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">GHK-CU</div>
+                        <div class="product-code">CU100</div>
+                    </div>
+                    <div class="product-price">45$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="45" 
+                               data-code="CU100"
+                               data-name="GHK-CU"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">Glutathione</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Glutathione</div>
+                        <div class="product-code">GTT</div>
+                    </div>
+                    <div class="product-price">65$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="65" 
+                               data-code="GTT"
+                               data-name="Glutathione"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">cagrilintide</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">cagrilintide</div>
+                        <div class="product-code">CGL5</div>
+                    </div>
+                    <div class="product-price">100$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="100" 
+                               data-code="CGL5"
+                               data-name="cagrilintide"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">cagrilintide</div>
+                        <div class="product-code">CGL10</div>
+                    </div>
+                    <div class="product-price">185$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="185" 
+                               data-code="CGL10"
+                               data-name="cagrilintide"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">Snap-8</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Snap-8</div>
+                        <div class="product-code">NP810</div>
+                    </div>
+                    <div class="product-price">45$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="45" 
+                               data-code="NP810"
+                               data-name="Snap-8"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">KPV</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">KPV</div>
+                        <div class="product-code">KPV5</div>
+                    </div>
+                    <div class="product-price">40$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="40" 
+                               data-code="KPV5"
+                               data-name="KPV"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">KPV</div>
+                        <div class="product-code">KPV10</div>
+                    </div>
+                    <div class="product-price">55$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="55" 
+                               data-code="KPV10"
+                               data-name="KPV"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">Lemon  Bottle</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Lemon  Bottle</div>
+                        <div class="product-code">柠檬瓶</div>
+                    </div>
+                    <div class="product-price">55$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="55" 
+                               data-code="柠檬瓶"
+                               data-name="Lemon  Bottle"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">Semax</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Semax</div>
+                        <div class="product-code">XA5</div>
+                    </div>
+                    <div class="product-price">40$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="40" 
+                               data-code="XA5"
+                               data-name="Semax"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Semax</div>
+                        <div class="product-code">XA11</div>
+                    </div>
+                    <div class="product-price">50$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="50" 
+                               data-code="XA11"
+                               data-name="Semax"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">Selank</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Selank</div>
+                        <div class="product-code">SK5</div>
+                    </div>
+                    <div class="product-price">40$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="40" 
+                               data-code="SK5"
+                               data-name="Selank"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Selank</div>
+                        <div class="product-code">SK11</div>
+                    </div>
+                    <div class="product-price">55$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="55" 
+                               data-code="SK11"
+                               data-name="Selank"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">IGF-1LR3</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">IGF-1LR3</div>
+                        <div class="product-code">IG01</div>
+                    </div>
+                    <div class="product-price">40$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="40" 
+                               data-code="IG01"
+                               data-name="IGF-1LR3"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">IGF-1LR3</div>
+                        <div class="product-code">IG1</div>
+                    </div>
+                    <div class="product-price">180$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="180" 
+                               data-code="IG1"
+                               data-name="IGF-1LR3"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">Tesamorelin</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Tesamorelin</div>
+                        <div class="product-code">TSM5</div>
+                    </div>
+                    <div class="product-price">110$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="110" 
+                               data-code="TSM5"
+                               data-name="Tesamorelin"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Tesamorelin</div>
+                        <div class="product-code">TSM10</div>
+                    </div>
+                    <div class="product-price">175$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="175" 
+                               data-code="TSM10"
+                               data-name="Tesamorelin"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">VIP5</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">VIP5</div>
+                        <div class="product-code">VIP5</div>
+                    </div>
+                    <div class="product-price">75$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="75" 
+                               data-code="VIP5"
+                               data-name="VIP5"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">VIP10</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">VIP10</div>
+                        <div class="product-code">VIP10</div>
+                    </div>
+                    <div class="product-price">145$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="145" 
+                               data-code="VIP10"
+                               data-name="VIP10"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">Ipamorelin</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Ipamorelin</div>
+                        <div class="product-code">IP5</div>
+                    </div>
+                    <div class="product-price">45$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="45" 
+                               data-code="IP5"
+                               data-name="Ipamorelin"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Ipamorelin</div>
+                        <div class="product-code">IP10</div>
+                    </div>
+                    <div class="product-price">80$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="80" 
+                               data-code="IP10"
+                               data-name="Ipamorelin"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">MOTS-c</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">MOTS-c</div>
+                        <div class="product-code">MS10</div>
+                    </div>
+                    <div class="product-price">65$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="65" 
+                               data-code="MS10"
+                               data-name="MOTS-c"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">MOTS-c</div>
+                        <div class="product-code">MS20</div>
+                    </div>
+                    <div class="product-price">115$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="115" 
+                               data-code="MS20"
+                               data-name="MOTS-c"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">MOTS-c</div>
+                        <div class="product-code">MS30</div>
+                    </div>
+                    <div class="product-price">145$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="145" 
+                               data-code="MS30"
+                               data-name="MOTS-c"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">MOTS-c</div>
+                        <div class="product-code">MS40</div>
+                    </div>
+                    <div class="product-price">185$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="185" 
+                               data-code="MS40"
+                               data-name="MOTS-c"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">SLU-PP-322</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">SLU-PP-322</div>
+                        <div class="product-code">322</div>
+                    </div>
+                    <div class="product-price">100$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="100" 
+                               data-code="322"
+                               data-name="SLU-PP-322"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">SLU-PP-322</div>
+                        <div class="product-code">ET10</div>
+                    </div>
+                    <div class="product-price">50$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="50" 
+                               data-code="ET10"
+                               data-name="SLU-PP-322"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">SLU-PP-322</div>
+                        <div class="product-code">Epithalon</div>
+                    </div>
+                    <div class="product-price">nan</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="nan" 
+                               data-code="Epithalon"
+                               data-name="SLU-PP-322"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">Epithalon</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Epithalon</div>
+                        <div class="product-code">ET50</div>
+                    </div>
+                    <div class="product-price">130$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="130" 
+                               data-code="ET50"
+                               data-name="Epithalon"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">PT-141</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">PT-141</div>
+                        <div class="product-code">P41</div>
+                    </div>
+                    <div class="product-price">60$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="60" 
+                               data-code="P41"
+                               data-name="PT-141"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">DSIP</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">DSIP</div>
+                        <div class="product-code">DS5</div>
+                    </div>
+                    <div class="product-price">45$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="45" 
+                               data-code="DS5"
+                               data-name="DSIP"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">DSIP</div>
+                        <div class="product-code">DS10</div>
+                    </div>
+                    <div class="product-price">80$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="80" 
+                               data-code="DS10"
+                               data-name="DSIP"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">Dermorphin</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Dermorphin</div>
+                        <div class="product-code">DR5</div>
+                    </div>
+                    <div class="product-price">50$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="50" 
+                               data-code="DR5"
+                               data-name="Dermorphin"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">Thymosin Alpha-1</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Thymosin Alpha-1</div>
+                        <div class="product-code">TA5</div>
+                    </div>
+                    <div class="product-price">90$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="90" 
+                               data-code="TA5"
+                               data-name="Thymosin Alpha-1"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Thymosin Alpha-1</div>
+                        <div class="product-code">TA10</div>
+                    </div>
+                    <div class="product-price">155$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="155" 
+                               data-code="TA10"
+                               data-name="Thymosin Alpha-1"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">Sermorelin Acetate</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Sermorelin Acetate</div>
+                        <div class="product-code">SMO5</div>
+                    </div>
+                    <div class="product-price">70$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="70" 
+                               data-code="SMO5"
+                               data-name="Sermorelin Acetate"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Sermorelin Acetate</div>
+                        <div class="product-code">SMO1 0</div>
+                    </div>
+                    <div class="product-price">120$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="120" 
+                               data-code="SMO1 0"
+                               data-name="Sermorelin Acetate"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">hcg</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">hcg</div>
+                        <div class="product-code">G5K</div>
+                    </div>
+                    <div class="product-price">85$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="85" 
+                               data-code="G5K"
+                               data-name="hcg"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">hcg</div>
+                        <div class="product-code">G10K</div>
+                    </div>
+                    <div class="product-price">150$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="150" 
+                               data-code="G10K"
+                               data-name="hcg"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">GHRP-6 Acetate</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">GHRP-6 Acetate</div>
+                        <div class="product-code">G65</div>
+                    </div>
+                    <div class="product-price">30$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="30" 
+                               data-code="G65"
+                               data-name="GHRP-6 Acetate"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">GHRP-6 Acetate</div>
+                        <div class="product-code">G610</div>
+                    </div>
+                    <div class="product-price">50$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="50" 
+                               data-code="G610"
+                               data-name="GHRP-6 Acetate"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">GHRP-2 Acetate</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">GHRP-2 Acetate</div>
+                        <div class="product-code">G25</div>
+                    </div>
+                    <div class="product-price">30$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="30" 
+                               data-code="G25"
+                               data-name="GHRP-2 Acetate"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">GHRP-2 Acetate</div>
+                        <div class="product-code">G210</div>
+                    </div>
+                    <div class="product-price">55$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="55" 
+                               data-code="G210"
+                               data-name="GHRP-2 Acetate"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">GHRP-2 Acetate</div>
+                        <div class="product-code">G215</div>
+                    </div>
+                    <div class="product-price">70$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="70" 
+                               data-code="G215"
+                               data-name="GHRP-2 Acetate"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">IGF-DES</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">IGF-DES</div>
+                        <div class="product-code">IGD</div>
+                    </div>
+                    <div class="product-price">55$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="55" 
+                               data-code="IGD"
+                               data-name="IGF-DES"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">SS-31</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">SS-31</div>
+                        <div class="product-code">2S10</div>
+                    </div>
+                    <div class="product-price">90$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="90" 
+                               data-code="2S10"
+                               data-name="SS-31"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">SS-31</div>
+                        <div class="product-code">2S50</div>
+                    </div>
+                    <div class="product-price">285$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="285" 
+                               data-code="2S50"
+                               data-name="SS-31"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">MT1</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">MT1</div>
+                        <div class="product-code">MT1</div>
+                    </div>
+                    <div class="product-price">45$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="45" 
+                               data-code="MT1"
+                               data-name="MT1"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">Mazdutide</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Mazdutide</div>
+                        <div class="product-code">MDT5</div>
+                    </div>
+                    <div class="product-price">110$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="110" 
+                               data-code="MDT5"
+                               data-name="Mazdutide"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Mazdutide</div>
+                        <div class="product-code">MDT1 0</div>
+                    </div>
+                    <div class="product-price">180$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="180" 
+                               data-code="MDT1 0"
+                               data-name="Mazdutide"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">BPC 10mg+GHK-Cu50mg+Tb500
+10mg</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">BPC 10mg+GHK-Cu50mg+Tb500
+10mg</div>
+                        <div class="product-code">BBG7 0</div>
+                    </div>
+                    <div class="product-price">160$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="160" 
+                               data-code="BBG7 0"
+                               data-name="BPC 10mg+GHK-Cu50mg+Tb500
+10mg"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">CU50+TB10+BC10+KPV10</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">CU50+TB10+BC10+KPV10</div>
+                        <div class="product-code">KLOW</div>
+                    </div>
+                    <div class="product-price">185$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="185" 
+                               data-code="KLOW"
+                               data-name="CU50+TB10+BC10+KPV10"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">cagrilintide 2.5mg+Samaglutide2.5mg</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">cagrilintide 2.5mg+Samaglutide2.5mg</div>
+                        <div class="product-code">CS5</div>
+                    </div>
+                    <div class="product-price">100$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="100" 
+                               data-code="CS5"
+                               data-name="cagrilintide 2.5mg+Samaglutide2.5mg"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">cagrilintide 5mg+Samaglutide5mg</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">cagrilintide 5mg+Samaglutide5mg</div>
+                        <div class="product-code">CS10</div>
+                    </div>
+                    <div class="product-price">180$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="180" 
+                               data-code="CS10"
+                               data-name="cagrilintide 5mg+Samaglutide5mg"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">LC120</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">LC120</div>
+                        <div class="product-code">LC120</div>
+                    </div>
+                    <div class="product-price">55$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="55" 
+                               data-code="LC120"
+                               data-name="LC120"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">LC216</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">LC216</div>
+                        <div class="product-code">LC216</div>
+                    </div>
+                    <div class="product-price">55$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="55" 
+                               data-code="LC216"
+                               data-name="LC216"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">BAC water</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">BAC water</div>
+                        <div class="product-code">WA3</div>
+                    </div>
+                    <div class="product-price">5$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="5" 
+                               data-code="WA3"
+                               data-name="BAC water"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">BAC water</div>
+                        <div class="product-code">WA10</div>
+                    </div>
+                    <div class="product-price">7$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="7" 
+                               data-code="WA10"
+                               data-name="BAC water"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">CJC-1295 Whitout DAC</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">CJC-1295 Whitout DAC</div>
+                        <div class="product-code">CND5</div>
+                    </div>
+                    <div class="product-price">80$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="80" 
+                               data-code="CND5"
+                               data-name="CJC-1295 Whitout DAC"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">CJC-1295 Whitout DAC</div>
+                        <div class="product-code">CND10</div>
+                    </div>
+                    <div class="product-price">130$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="130" 
+                               data-code="CND10"
+                               data-name="CJC-1295 Whitout DAC"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">CJC-1295 Whit DAC</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">CJC-1295 Whit DAC</div>
+                        <div class="product-code">CD5</div>
+                    </div>
+                    <div class="product-price">155$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="155" 
+                               data-code="CD5"
+                               data-name="CJC-1295 Whit DAC"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">Hexarelin</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Hexarelin</div>
+                        <div class="product-code">HX2</div>
+                    </div>
+                    <div class="product-price">55$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="55" 
+                               data-code="HX2"
+                               data-name="Hexarelin"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Hexarelin</div>
+                        <div class="product-code">HX5</div>
+                    </div>
+                    <div class="product-price">85$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="85" 
+                               data-code="HX5"
+                               data-name="Hexarelin"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Hexarelin</div>
+                        <div class="product-code">HX10</div>
+                    </div>
+                    <div class="product-price">150$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="150" 
+                               data-code="HX10"
+                               data-name="Hexarelin"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">Ara-290</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Ara-290</div>
+                        <div class="product-code">RA10</div>
+                    </div>
+                    <div class="product-price">60$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="60" 
+                               data-code="RA10"
+                               data-name="Ara-290"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">cerebrolysin  60mg  *6  vials</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">cerebrolysin  60mg  *6  vials</div>
+                        <div class="product-code">CBL6
+0</div>
+                    </div>
+                    <div class="product-price">22$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="22" 
+                               data-code="CBL6
+0"
+                               data-name="cerebrolysin  60mg  *6  vials"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">Thymalin</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Thymalin</div>
+                        <div class="product-code">TY10</div>
+                    </div>
+                    <div class="product-price">60$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="60" 
+                               data-code="TY10"
+                               data-name="Thymalin"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">LL37</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">LL37</div>
+                        <div class="product-code">375</div>
+                    </div>
+                    <div class="product-price">85$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="85" 
+                               data-code="375"
+                               data-name="LL37"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">Survodutide</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Survodutide</div>
+                        <div class="product-code">SUR10</div>
+                    </div>
+                    <div class="product-price">250$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="250" 
+                               data-code="SUR10"
+                               data-name="Survodutide"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">Pinealon</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Pinealon</div>
+                        <div class="product-code">PI5</div>
+                    </div>
+                    <div class="product-price">40$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="40" 
+                               data-code="PI5"
+                               data-name="Pinealon"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Pinealon</div>
+                        <div class="product-code">PI10</div>
+                    </div>
+                    <div class="product-price">60$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="60" 
+                               data-code="PI10"
+                               data-name="Pinealon"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Pinealon</div>
+                        <div class="product-code">PI20</div>
+                    </div>
+                    <div class="product-price">90$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="90" 
+                               data-code="PI20"
+                               data-name="Pinealon"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">Oxytocin Acetate*2mg</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Oxytocin Acetate*2mg</div>
+                        <div class="product-code">OT2</div>
+                    </div>
+                    <div class="product-price">25$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="25" 
+                               data-code="OT2"
+                               data-name="Oxytocin Acetate*2mg"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Oxytocin Acetate*2mg</div>
+                        <div class="product-code">OT5</div>
+                    </div>
+                    <div class="product-price">45$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="45" 
+                               data-code="OT5"
+                               data-name="Oxytocin Acetate*2mg"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Oxytocin Acetate*2mg</div>
+                        <div class="product-code">OT10</div>
+                    </div>
+                    <div class="product-price">80$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="80" 
+                               data-code="OT10"
+                               data-name="Oxytocin Acetate*2mg"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">HMG 75iu*10</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">HMG 75iu*10</div>
+                        <div class="product-code">G75</div>
+                    </div>
+                    <div class="product-price">60$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="60" 
+                               data-code="G75"
+                               data-name="HMG 75iu*10"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">HMG 75iu*10</div>
+                        <div class="product-code">nan</div>
+                    </div>
+                    <div class="product-price">nan</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="nan" 
+                               data-code="nan"
+                               data-name="HMG 75iu*10"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">BPC157</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">BPC157</div>
+                        <div class="product-code">BC10</div>
+                    </div>
+                    <div class="product-price">70$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="70" 
+                               data-code="BC10"
+                               data-name="BPC157"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">BPC157</div>
+                        <div class="product-code">BC5</div>
+                    </div>
+                    <div class="product-price">40$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="40" 
+                               data-code="BC5"
+                               data-name="BPC157"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">TB500/TB4</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">TB500/TB4</div>
+                        <div class="product-code">TB10</div>
+                    </div>
+                    <div class="product-price">130$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="130" 
+                               data-code="TB10"
+                               data-name="TB500/TB4"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">TB500/TB4</div>
+                        <div class="product-code">TB5</div>
+                    </div>
+                    <div class="product-price">75$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="75" 
+                               data-code="TB5"
+                               data-name="TB500/TB4"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">NAD</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">NAD</div>
+                        <div class="product-code">NJ1000</div>
+                    </div>
+                    <div class="product-price">120$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="120" 
+                               data-code="NJ1000"
+                               data-name="NAD"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">NAD</div>
+                        <div class="product-code">NJ500</div>
+                    </div>
+                    <div class="product-price">75$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="75" 
+                               data-code="NJ500"
+                               data-name="NAD"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">NAD</div>
+                        <div class="product-code">NJ100</div>
+                    </div>
+                    <div class="product-price">40$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="40" 
+                               data-code="NJ100"
+                               data-name="NAD"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">BPC 10mg + TB 10mg</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">BPC 10mg + TB 10mg</div>
+                        <div class="product-code">BB20</div>
+                    </div>
+                    <div class="product-price">160$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="160" 
+                               data-code="BB20"
+                               data-name="BPC 10mg + TB 10mg"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">BPC 5mg + TB 5mg</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">BPC 5mg + TB 5mg</div>
+                        <div class="product-code">BB10</div>
+                    </div>
+                    <div class="product-price">95$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="95" 
+                               data-code="BB10"
+                               data-name="BPC 5mg + TB 5mg"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">AICAR</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">AICAR</div>
+                        <div class="product-code">AR50</div>
+                    </div>
+                    <div class="product-price">55$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="55" 
+                               data-code="AR50"
+                               data-name="AICAR"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">FOXO4</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">FOXO4</div>
+                        <div class="product-code">F410</div>
+                    </div>
+                    <div class="product-price">260$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="260" 
+                               data-code="F410"
+                               data-name="FOXO4"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">Adipotide</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Adipotide</div>
+                        <div class="product-code">AP2</div>
+                    </div>
+                    <div class="product-price">90$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="90" 
+                               data-code="AP2"
+                               data-name="Adipotide"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">Adipotide</div>
+                        <div class="product-code">AP5</div>
+                    </div>
+                    <div class="product-price">165$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="165" 
+                               data-code="AP5"
+                               data-name="Adipotide"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">KissPeptin-10</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">KissPeptin-10</div>
+                        <div class="product-code">KS5</div>
+                    </div>
+                    <div class="product-price">55$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="55" 
+                               data-code="KS5"
+                               data-name="KissPeptin-10"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">KissPeptin-10</div>
+                        <div class="product-code">KS10</div>
+                    </div>
+                    <div class="product-price">95$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="95" 
+                               data-code="KS10"
+                               data-name="KissPeptin-10"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">AOD9604</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">AOD9604</div>
+                        <div class="product-code">5AD</div>
+                    </div>
+                    <div class="product-price">95$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="95" 
+                               data-code="5AD"
+                               data-name="AOD9604"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">AOD9604</div>
+                        <div class="product-code">10AD</div>
+                    </div>
+                    <div class="product-price">145$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="145" 
+                               data-code="10AD"
+                               data-name="AOD9604"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">5-amino-1mq</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">5-amino-1mq</div>
+                        <div class="product-code">5AM</div>
+                    </div>
+                    <div class="product-price">40$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="40" 
+                               data-code="5AM"
+                               data-name="5-amino-1mq"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">5-amino-1mq</div>
+                        <div class="product-code">50AM</div>
+                    </div>
+                    <div class="product-price">95$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="95" 
+                               data-code="50AM"
+                               data-name="5-amino-1mq"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">CJC-1295  without DAC 5mg + IPA 5mg</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">CJC-1295  without DAC 5mg + IPA 5mg</div>
+                        <div class="product-code">CP10</div>
+                    </div>
+                    <div class="product-price">95$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="95" 
+                               data-code="CP10"
+                               data-name="CJC-1295  without DAC 5mg + IPA 5mg"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="product-category">
+                <div class="category-header">B12，Each bottle contains 10 ml, with 1 mg of
+B12 per ml</div>
+
+                <div class="product-item">
+                    <div class="product-info">
+                        <div class="product-name">B12，Each bottle contains 10 ml, with 1 mg of
+B12 per ml</div>
+                        <div class="product-code">B12</div>
+                    </div>
+                    <div class="product-price">20$</div>
+                    <div class="quantity-input">
+                        <input type="number" 
+                               class="qty-input" 
+                               data-price="20" 
+                               data-code="B12"
+                               data-name="B12，Each bottle contains 10 ml, with 1 mg of
+B12 per ml"
+                               min="0" 
+                               value="0" 
+                               step="1">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="summary">
+                <div class="summary-row">
+                    <span>Total Vials:</span>
+                    <span id="totalVials">0</span>
+                </div>
+                <div class="summary-row total">
+                    <span>Total Cost:</span>
+                    <span id="totalCost">$0.00</span>
+                </div>
+                <button class="submit-btn" onclick="submitOrder()">Submit Order</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Calculate totals
+        function updateTotals() {
+            const inputs = document.querySelectorAll('.qty-input');
+            let totalVials = 0;
+            let totalCost = 0;
+
+            inputs.forEach(input => {
+                const qty = parseInt(input.value) || 0;
+                const price = parseFloat(input.dataset.price) || 0;
+                totalVials += qty;
+                totalCost += qty * price;
+            });
+
+            document.getElementById('totalVials').textContent = totalVials;
+            document.getElementById('totalCost').textContent = '$' + totalCost.toFixed(2);
+        }
+
+        // Add event listeners
+        document.querySelectorAll('.qty-input').forEach(input => {
+            input.addEventListener('input', updateTotals);
+        });
+
+        // Submit order
+        function submitOrder() {
+            const name = document.getElementById('customerName').value.trim();
+
+            if (!name) {
+                alert('Please enter your name before submitting.');
+                return;
+            }
+
+            const inputs = document.querySelectorAll('.qty-input');
+            let order = [];
+
+            inputs.forEach(input => {
+                const qty = parseInt(input.value) || 0;
+                if (qty > 0) {
+                    order.push({
+                        name: input.dataset.name,
+                        code: input.dataset.code,
+                        quantity: qty,
+                        price: input.dataset.price
+                    });
+                }
+            });
+
+            if (order.length === 0) {
+                alert('Please select at least one item to order.');
+                return;
+            }
+
+            // Create order summary
+            let orderText = `Order from: ${name}\n\n`;
+            let total = 0;
+
+            order.forEach(item => {
+                const itemTotal = item.quantity * parseFloat(item.price);
+                orderText += `${item.code} (${item.name}): ${item.quantity} vials @ $${item.price} = $${itemTotal.toFixed(2)}\n`;
+                total += itemTotal;
+            });
+
+            orderText += `\nTotal: $${total.toFixed(2)}`;
+
+            // Copy to clipboard
+            navigator.clipboard.writeText(orderText).then(() => {
+                alert('✅ Order copied to clipboard!\n\nPaste this into your group chat or email.');
+            }).catch(() => {
+                alert('Order Summary:\n\n' + orderText);
+            });
+        }
+    </script>
+</body>
+</html>
